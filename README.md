@@ -1,6 +1,6 @@
 # 🎮 GamesYs
 
-![Logo de GamesYs](assets/gamesys-logo.svg)
+![Logo de GamesYs](GamesYs README/assets/gamesys-logo.svg)
 
 ### Todos tus juegos. Un solo lugar. ✨
 
@@ -14,7 +14,7 @@ Dashboard de juegos para navegador con una biblioteca visual, búsqueda, favorit
 
 **[▶️ Abrir GamesYs](https://gamesys-ceci-terrorr.pages.dev/)** · **[🔐 Panel de administración](https://gamesys-ceci-terrorr-admin.pages.dev/)**
 
-![Vista real de la biblioteca de GamesYs](assets/biblioteca.jpg)
+![Vista real de la biblioteca de GamesYs](GamesYs README/assets/biblioteca.jpg)
 
 > 📸 Las imágenes muestran la interfaz consultada. El catálogo y la disponibilidad corresponden a la revisión del **7 de diciembre de 2026**. Las partidas se guardan según las funciones de cada juego.
 
